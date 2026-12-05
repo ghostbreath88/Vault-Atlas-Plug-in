@@ -1,0 +1,14 @@
+{
+    "name":"vault-atlas-plugin",
+    "version":"0.1.0",
+"description":"Dashboard and graph explorer for your vault.",
+"main":"main.js",
+"license":"MIT",
+"devDependencies":{
+    "esbuild":"^0.25.0",
+    "obsidian":"latest",
+    "typescript":"^5.8.0",
+    "builtin-modules":"^5.0.0",
+    "@types/node":"^24.0.0"
+}
+}
